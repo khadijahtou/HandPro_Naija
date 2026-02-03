@@ -2,12 +2,11 @@ import React from "react";
 
 function Work() {
   return (
-    <div className="bg-gray-400 text-center">
+    <div className="bg-gray-200 text-center p-12">
       <h3 className=" text-center md:text-[26px] text-[16px] font-bold">
-        {" "}
         How It Works
       </h3>
-      <p>Get your job done in 3 simple steps</p>
+      <p className="mt-2 text-[18px]">Get your job done in 3 simple steps</p>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3 ">
         <div className="text-center flex flex-col  items-center  ">
           <h2 className="border w-12 h-12  rounded-full bg-amber-800 py-2 text-center ">

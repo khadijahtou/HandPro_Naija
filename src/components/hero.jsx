@@ -1,8 +1,14 @@
+import { MapPin } from "lucide-react";
 import React from "react";
 
 function Hero() {
   return (
     <div className="p-2 md:px-4 md:py-5 bg-gray-100 flex flex-col gap-3 justify-between">
+      <div className="text-center border w-52 mx-auto p-1 rounded bg-zinc-300">
+        {" "}
+        <MapPin className="w-3 h-3 inline-block mr-1" />
+        Serving Abuja, Nigeria
+      </div>
       <h2 className=" text-48px md:text-5xl text-center text-black font-bold">
         Find Trusted Artisans in Abuja -Fast, Verified, Reliable And Hassel-Free
       </h2>
